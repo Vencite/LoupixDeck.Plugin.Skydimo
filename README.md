@@ -1,6 +1,6 @@
 # Skydimo for LoupixDeck
 
-Control your Skydimo ambient lights from [LoupixDeck](https://github.com/RadiatorTwo/LoupixDeck): switch effects with a button, change brightness with a dial.
+Control your [Skydimo](https://skydimo.com/) ambient lights from [LoupixDeck](https://github.com/RadiatorTwo/LoupixDeck): switch effects with a button, change brightness with a dial.
 
 <p align="center">
   <img src="images/deck.png" alt="Skydimo buttons and a brightness dial in LoupixDeck" width="760">
@@ -35,4 +35,10 @@ Download the ZIP from [Releases](https://github.com/Vencite/LoupixDeck.Plugin.Sk
 - Icons and labels are normal LoupixDeck layers, so you can change them.
 - Tested with Skydimo 3.0.2 and one LED strip (SK0127).
 
-This is an unofficial plugin, not made by Skydimo. Building it yourself: [DEVELOPMENT.md](DEVELOPMENT.md). License: [MIT](LICENSE).
+## License
+
+The plugin's code is under the [MIT License](LICENSE).
+
+This is an unofficial, community-made plugin. It is not affiliated with or endorsed by Skydimo. Skydimo and its logo belong to their owner. The plugin contains no Skydimo code or artwork: it talks to the Skydimo app installed on your computer, which has its own license and terms.
+
+To build the plugin yourself, see [DEVELOPMENT.md](DEVELOPMENT.md).
