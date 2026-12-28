@@ -1,0 +1,12 @@
+{
+  "id": "skydimo",
+  "name": "Skydimo",
+  "version": "1.0.0",
+  "sdkVersion": "1.39.0",
+  "iconFile": "icon.png",
+  "entryAssembly": "LoupixDeck.Plugin.Skydimo.dll",
+  "platform": "Windows",
+  "author": "Vencite",
+  "description": "Control Skydimo lights: brightness, power and effects.",
+  "projectUrl": "https://github.com/Vencite/LoupixDeck.Plugin.Skydimo"
+}
